@@ -5,9 +5,9 @@ const app = express();
 
 const PORT = 3000;
 
-// GET API to fetch all products
+// GET route to display the product form
 app.get('/api/products', (req, res) => {
-    res.sendFile(path.join(__dirname, 'view', 'products.html'));
+    res.sendFile(path.join(__dirname, 'VIEW', 'products.html'));
 });
 
 // Start the server
