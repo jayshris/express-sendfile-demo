@@ -11,6 +11,7 @@ const products = [];
 
 // Middleware to read JSON request body
 app.use(express.json());
+
 app.use(express.static('public'));
 
 // GET route - Serve the HTML form
@@ -28,12 +29,14 @@ app.post('/api/products', (req, res) => {
     products.push(product);
 
     res.status(201).json({
-        message: 'Product added successfully',
+        message: "Product added successfully",
         product: product
     });
+
 });
 
 // Start server
+
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
 });
